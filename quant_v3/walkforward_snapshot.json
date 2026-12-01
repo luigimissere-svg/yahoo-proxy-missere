@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-01T09:05:49.708190+00:00",
+    "generated_at": "2026-12-01T19:12:28.000268+00:00",
     "generator": "quant_v3/scripts/generate_wf_snapshot.py",
     "source_results_csv": "wf_full_v3_results.csv",
     "source_stability_json": "wf_full_v3_stability.json",
@@ -13,15 +13,15 @@
     "next_revalidation_due": "2026-06-22"
   },
   "aggregate": {
-    "n_folds": 6,
+    "n_folds": 7,
     "n_folds_valid": 6,
     "n_folds_insufficient_is": 0,
-    "n_folds_insufficient_oos": 0,
+    "n_folds_insufficient_oos": 1,
     "is_sharpe_mean": 1.3560628628987608,
     "oos_sharpe_mean": 0.6740449777874171,
     "degradation_mean": 0.6166898525501143,
     "overfitting_count": 2,
-    "overfitting_pct": 33.3,
+    "overfitting_pct": 28.6,
     "stability_level": "high"
   },
   "active_params": {
@@ -85,56 +85,57 @@
   "param_stability": {
     "threshold": {
       "distribution": {
-        "0.25": 3,
+        "0.25": 4,
         "0.2": 3
       },
       "winner_value": "0.25",
-      "winner_count": 3,
-      "total_folds": 6,
+      "winner_count": 4,
+      "total_folds": 7,
       "is_stable": true,
-      "stability_pct": 50.0
+      "stability_pct": 57.1
     },
     "min_concordant": {
       "distribution": {
-        "3": 3,
+        "3": 4,
         "2": 3
       },
       "winner_value": "3",
-      "winner_count": 3,
-      "total_folds": 6,
+      "winner_count": 4,
+      "total_folds": 7,
       "is_stable": true,
-      "stability_pct": 50.0
+      "stability_pct": 57.1
     },
     "target_risk_pct": {
       "distribution": {
-        "0.008": 6
+        "0.008": 7
       },
       "winner_value": "0.008",
-      "winner_count": 6,
-      "total_folds": 6,
+      "winner_count": 7,
+      "total_folds": 7,
       "is_stable": true,
       "stability_pct": 100.0
     },
     "max_sector_pct": {
       "distribution": {
-        "None": 4,
+        "None": 5,
         "0.3": 2
       },
       "winner_value": "None",
-      "winner_count": 4,
-      "total_folds": 6,
+      "winner_count": 5,
+      "total_folds": 7,
       "is_stable": true,
-      "stability_pct": 66.7
+      "stability_pct": 71.4
     },
     "max_portfolio_beta": {
       "distribution": {
-        "None": 6
+        "None": 6,
+        "1.3": 1
       },
       "winner_value": "None",
       "winner_count": 6,
-      "total_folds": 6,
+      "total_folds": 7,
       "is_stable": true,
-      "stability_pct": 100.0
+      "stability_pct": 85.7
     }
   },
   "folds": [
@@ -334,6 +335,39 @@
         "target_risk_pct": 0.008,
         "max_sector_pct": null,
         "max_portfolio_beta": null
+      }
+    },
+    {
+      "fold_id": 7,
+      "is_start": "2025-08-22",
+      "is_end": "2026-08-22",
+      "oos_start": "2026-08-22",
+      "oos_end": "2026-11-22",
+      "is_sharpe": 1.4015211539482098,
+      "oos_sharpe": null,
+      "is_sharpe_bt": 1.4028655390572635,
+      "oos_sharpe_bt": 0.0,
+      "is_sharpe_flag": "ok",
+      "oos_sharpe_flag": "insufficient_window",
+      "is_n_bars": 522,
+      "oos_n_bars": 326,
+      "is_n_nonzero_returns": 270,
+      "oos_n_nonzero_returns": 0,
+      "degradation_ratio": null,
+      "overfitting_flag": false,
+      "is_pnl_pct": 65.23677593823625,
+      "oos_pnl_pct": 0.0,
+      "is_max_dd_pct": 15.814849141516866,
+      "oos_max_dd_pct": 0.0,
+      "is_trades": 10,
+      "oos_trades": 0,
+      "n_combos_evaluated": 72,
+      "best_params": {
+        "threshold": 0.25,
+        "min_concordant": 3,
+        "target_risk_pct": 0.008,
+        "max_sector_pct": null,
+        "max_portfolio_beta": 1.3
       }
     }
   ]
