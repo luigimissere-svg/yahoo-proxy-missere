@@ -1,6 +1,6 @@
 {
   "engine_version": "2.0",
-  "generated_at": "2026-12-09T01:23:48.828272+00:00",
+  "generated_at": "2026-12-09T04:36:10.339148+00:00",
   "benchmark": {
     "ftse_mib_var": 0.0,
     "sp500_var": 0.48
@@ -57,23 +57,23 @@
       "price": 23.52,
       "currency": "EUR",
       "var_pct": -1.75,
-      "atr_pct": 1.2829702099989888,
+      "atr_pct": 1.4334320163800283,
       "thresholds": {
-        "opportunity": -3.21,
-        "caution": -1.28,
-        "rally": 1.28,
-        "momentum": 3.21,
-        "atr_pct": 1.28,
+        "opportunity": -3.58,
+        "caution": -1.43,
+        "rally": 1.43,
+        "momentum": 3.58,
+        "atr_pct": 1.43,
         "method": "adaptive"
       },
       "tag": "CAUTION",
       "base_score": -2,
       "volume_z": -0.19,
       "volume_label": "\u2713 normale",
-      "rsi": 75.0,
-      "ma50_distance_pct": 7.53,
-      "mean_reversion_score": -2,
-      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 75.0 ipercomprato",
+      "rsi": 65.7,
+      "ma50_distance_pct": 5.35,
+      "mean_reversion_score": -1,
+      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 65.7 forte",
       "relative_strength": {
         "delta": -1.75,
         "label": "\u2198 peggio del mercato -1.75%"
@@ -84,44 +84,8 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -3.58,
+      "composite_score": -3.08,
       "action": "\ud83d\udd34 REDUCE"
-    },
-    {
-      "ticker": "SE",
-      "side": "HOLDING",
-      "price": 73.4,
-      "currency": "USD",
-      "var_pct": 3.88,
-      "atr_pct": 4.348994512426155,
-      "thresholds": {
-        "opportunity": -10.87,
-        "caution": -4.35,
-        "rally": 4.35,
-        "momentum": 10.87,
-        "atr_pct": 4.35,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -0.53,
-      "volume_label": "\u2713 normale",
-      "rsi": 47.7,
-      "ma50_distance_pct": -11.64,
-      "mean_reversion_score": 2,
-      "mean_reversion_label": "\ud83d\udcc9 oversold mild | prezzo -11.6% sotto MA50",
-      "relative_strength": {
-        "delta": 3.4,
-        "label": "\ud83d\ude80 sovraperforma +3.4%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": 1.86,
-      "action": "\u2197 ACCUMULATE"
     },
     {
       "ticker": "ADBE",
@@ -157,6 +121,42 @@
       },
       "persistence_days": 1,
       "composite_score": 1.65,
+      "action": "\u2197 ACCUMULATE"
+    },
+    {
+      "ticker": "SE",
+      "side": "HOLDING",
+      "price": 73.4,
+      "currency": "USD",
+      "var_pct": 3.88,
+      "atr_pct": 4.298559376415059,
+      "thresholds": {
+        "opportunity": -10.75,
+        "caution": -4.3,
+        "rally": 4.3,
+        "momentum": 10.75,
+        "atr_pct": 4.3,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -0.51,
+      "volume_label": "\u2713 normale",
+      "rsi": 59.0,
+      "ma50_distance_pct": -7.63,
+      "mean_reversion_score": 1,
+      "mean_reversion_label": "\ud83d\udcc9 oversold mild",
+      "relative_strength": {
+        "delta": 3.4,
+        "label": "\ud83d\ude80 sovraperforma +3.4%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 1.37,
       "action": "\u2197 ACCUMULATE"
     },
     {
@@ -376,26 +376,62 @@
       "action": "\u2197 ACCUMULATE"
     },
     {
+      "ticker": "ITX.MC",
+      "side": "WATCHLIST",
+      "price": 59.58,
+      "currency": "EUR",
+      "var_pct": -0.37,
+      "atr_pct": 2.044911964285976,
+      "thresholds": {
+        "opportunity": -5.11,
+        "caution": -2.04,
+        "rally": 2.04,
+        "momentum": 5.11,
+        "atr_pct": 2.04,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -2.41,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 51.5,
+      "ma50_distance_pct": 4.87,
+      "mean_reversion_score": 0,
+      "mean_reversion_label": "neutrale",
+      "relative_strength": {
+        "delta": -0.37,
+        "label": "in linea"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": -0.83,
+      "action": "\u2198 MONITOR"
+    },
+    {
       "ticker": "FER.MC",
       "side": "WATCHLIST",
       "price": 55.62,
       "currency": "EUR",
       "var_pct": -0.43,
-      "atr_pct": 2.278656247098881,
+      "atr_pct": 2.2628041152916483,
       "thresholds": {
-        "opportunity": -5.7,
-        "caution": -2.28,
-        "rally": 2.28,
-        "momentum": 5.7,
-        "atr_pct": 2.28,
+        "opportunity": -5.66,
+        "caution": -2.26,
+        "rally": 2.26,
+        "momentum": 5.66,
+        "atr_pct": 2.26,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
       "volume_z": -0.67,
       "volume_label": "\u2713 normale",
-      "rsi": 51.8,
-      "ma50_distance_pct": 10.87,
+      "rsi": 51.4,
+      "ma50_distance_pct": 10.05,
       "mean_reversion_score": -1,
       "mean_reversion_label": "\ud83d\udcc8 overbought mild",
       "relative_strength": {
@@ -409,6 +445,42 @@
       },
       "persistence_days": 1,
       "composite_score": -0.83,
+      "action": "\u2198 MONITOR"
+    },
+    {
+      "ticker": "REP.MC",
+      "side": "WATCHLIST",
+      "price": 28.58,
+      "currency": "EUR",
+      "var_pct": -0.1,
+      "atr_pct": 2.936037297822192,
+      "thresholds": {
+        "opportunity": -7.34,
+        "caution": -2.94,
+        "rally": 2.94,
+        "momentum": 7.34,
+        "atr_pct": 2.94,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -4.2,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 33.8,
+      "ma50_distance_pct": -2.17,
+      "mean_reversion_score": 1,
+      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 33.8 debole",
+      "relative_strength": {
+        "delta": -0.1,
+        "label": "in linea"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": -0.79,
       "action": "\u2198 MONITOR"
     },
     {
@@ -484,30 +556,30 @@
       "action": "\u2197 ACCUMULATE"
     },
     {
-      "ticker": "REP.MC",
+      "ticker": "AENA.MC",
       "side": "WATCHLIST",
-      "price": 28.58,
+      "price": 28.66,
       "currency": "EUR",
-      "var_pct": -0.1,
-      "atr_pct": 2.936037297822192,
+      "var_pct": -0.35,
+      "atr_pct": 1.634215575547893,
       "thresholds": {
-        "opportunity": -7.34,
-        "caution": -2.94,
-        "rally": 2.94,
-        "momentum": 7.34,
-        "atr_pct": 2.94,
+        "opportunity": -4.09,
+        "caution": -1.63,
+        "rally": 1.63,
+        "momentum": 4.09,
+        "atr_pct": 1.63,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": 0.79,
-      "volume_label": "\u2713 normale",
-      "rsi": 33.8,
-      "ma50_distance_pct": -2.17,
-      "mean_reversion_score": 1,
-      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 33.8 debole",
+      "volume_z": -2.15,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 56.6,
+      "ma50_distance_pct": 5.89,
+      "mean_reversion_score": 0,
+      "mean_reversion_label": "neutrale",
       "relative_strength": {
-        "delta": -0.1,
+        "delta": -0.35,
         "label": "in linea"
       },
       "calendar": {
@@ -516,8 +588,8 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": 0.71,
-      "action": "\u2197 ACCUMULATE"
+      "composite_score": -0.75,
+      "action": "\u2198 MONITOR"
     },
     {
       "ticker": "AMT",
@@ -556,26 +628,62 @@
       "action": "\u2198 MONITOR"
     },
     {
+      "ticker": "BBVA.MC",
+      "side": "WATCHLIST",
+      "price": 21.84,
+      "currency": "EUR",
+      "var_pct": -0.18,
+      "atr_pct": 2.631235858723543,
+      "thresholds": {
+        "opportunity": -6.58,
+        "caution": -2.63,
+        "rally": 2.63,
+        "momentum": 6.58,
+        "atr_pct": 2.63,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -3.44,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 38.1,
+      "ma50_distance_pct": -4.06,
+      "mean_reversion_score": 1,
+      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 38.1 debole",
+      "relative_strength": {
+        "delta": -0.18,
+        "label": "in linea"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": -0.59,
+      "action": "\u2198 MONITOR"
+    },
+    {
       "ticker": "META",
       "side": "HOLDING",
       "price": 660.62,
       "currency": "USD",
       "var_pct": 1.54,
-      "atr_pct": 4.023646533766681,
+      "atr_pct": 4.013760356900596,
       "thresholds": {
-        "opportunity": -10.06,
-        "caution": -4.02,
-        "rally": 4.02,
-        "momentum": 10.06,
-        "atr_pct": 4.02,
+        "opportunity": -10.03,
+        "caution": -4.01,
+        "rally": 4.01,
+        "momentum": 10.03,
+        "atr_pct": 4.01,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
       "volume_z": 0.5,
       "volume_label": "\u2713 normale",
-      "rsi": 55.6,
-      "ma50_distance_pct": -1.37,
+      "rsi": 59.6,
+      "ma50_distance_pct": 0.32,
       "mean_reversion_score": 0,
       "mean_reversion_label": "neutrale",
       "relative_strength": {
@@ -700,42 +808,6 @@
       "action": "\u26aa HOLD"
     },
     {
-      "ticker": "ITX.MC",
-      "side": "WATCHLIST",
-      "price": 59.58,
-      "currency": "EUR",
-      "var_pct": -0.37,
-      "atr_pct": 2.044911964285976,
-      "thresholds": {
-        "opportunity": -5.11,
-        "caution": -2.04,
-        "rally": 2.04,
-        "momentum": 5.11,
-        "atr_pct": 2.04,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -0.91,
-      "volume_label": "\u2713 normale",
-      "rsi": 51.5,
-      "ma50_distance_pct": 4.87,
-      "mean_reversion_score": 0,
-      "mean_reversion_label": "neutrale",
-      "relative_strength": {
-        "delta": -0.37,
-        "label": "in linea"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -0.38,
-      "action": "\u26aa HOLD"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "side": "HOLDING",
       "price": 281.8,
@@ -769,42 +841,6 @@
       },
       "persistence_days": 1,
       "composite_score": -0.37,
-      "action": "\u26aa HOLD"
-    },
-    {
-      "ticker": "AENA.MC",
-      "side": "WATCHLIST",
-      "price": 28.66,
-      "currency": "EUR",
-      "var_pct": -0.35,
-      "atr_pct": 1.634215575547893,
-      "thresholds": {
-        "opportunity": -4.09,
-        "caution": -1.63,
-        "rally": 1.63,
-        "momentum": 4.09,
-        "atr_pct": 1.63,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -0.67,
-      "volume_label": "\u2713 normale",
-      "rsi": 56.6,
-      "ma50_distance_pct": 5.89,
-      "mean_reversion_score": 0,
-      "mean_reversion_label": "neutrale",
-      "relative_strength": {
-        "delta": -0.35,
-        "label": "in linea"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -0.31,
       "action": "\u26aa HOLD"
     },
     {
@@ -877,42 +913,6 @@
       },
       "persistence_days": 1,
       "composite_score": -0.25,
-      "action": "\u26aa HOLD"
-    },
-    {
-      "ticker": "BBVA.MC",
-      "side": "WATCHLIST",
-      "price": 21.84,
-      "currency": "EUR",
-      "var_pct": -0.18,
-      "atr_pct": 2.631235858723543,
-      "thresholds": {
-        "opportunity": -6.58,
-        "caution": -2.63,
-        "rally": 2.63,
-        "momentum": 6.58,
-        "atr_pct": 2.63,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -0.65,
-      "volume_label": "\u2713 normale",
-      "rsi": 38.1,
-      "ma50_distance_pct": -4.06,
-      "mean_reversion_score": 1,
-      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 38.1 debole",
-      "relative_strength": {
-        "delta": -0.18,
-        "label": "in linea"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": 0.25,
       "action": "\u26aa HOLD"
     },
     {
@@ -1029,21 +1029,21 @@
       "price": 83.98,
       "currency": "USD",
       "var_pct": 0.79,
-      "atr_pct": 3.378539584705018,
+      "atr_pct": 3.3137139392988284,
       "thresholds": {
-        "opportunity": -8.45,
-        "caution": -3.38,
-        "rally": 3.38,
-        "momentum": 8.45,
-        "atr_pct": 3.38,
+        "opportunity": -8.28,
+        "caution": -3.31,
+        "rally": 3.31,
+        "momentum": 8.28,
+        "atr_pct": 3.31,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -0.58,
+      "volume_z": -0.57,
       "volume_label": "\u2713 normale",
-      "rsi": 47.7,
-      "ma50_distance_pct": 5.58,
+      "rsi": 51.1,
+      "ma50_distance_pct": 6.07,
       "mean_reversion_score": 0,
       "mean_reversion_label": "neutrale",
       "relative_strength": {
