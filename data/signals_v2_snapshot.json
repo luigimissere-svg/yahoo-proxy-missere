@@ -1,9 +1,9 @@
 {
   "engine_version": "2.0",
-  "generated_at": "2026-12-22T18:28:55.284761+00:00",
+  "generated_at": "2026-12-22T20:58:30.607702+00:00",
   "benchmark": {
     "ftse_mib_var": 0.59,
-    "sp500_var": -0.64
+    "sp500_var": -0.39
   },
   "modules_active": [
     "adaptive_atr_thresholds",
@@ -32,7 +32,7 @@
       },
       "tag": "RALLY",
       "base_score": 2,
-      "volume_z": 0.06,
+      "volume_z": 0.01,
       "volume_label": "\u2713 normale",
       "rsi": 39.3,
       "ma50_distance_pct": 0.4,
@@ -48,35 +48,71 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": 3.18,
+      "composite_score": 3.17,
       "action": "\ud83d\udfe2 BUY"
+    },
+    {
+      "ticker": "ADBE",
+      "side": "HOLDING",
+      "price": 205.97,
+      "currency": "USD",
+      "var_pct": 1.66,
+      "atr_pct": 4.0645898089280506,
+      "thresholds": {
+        "opportunity": -10.16,
+        "caution": -4.06,
+        "rally": 4.06,
+        "momentum": 10.16,
+        "atr_pct": 4.06,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -0.89,
+      "volume_label": "\u2713 normale",
+      "rsi": 35.5,
+      "ma50_distance_pct": -11.25,
+      "mean_reversion_score": 3,
+      "mean_reversion_label": "\ud83d\udfe2 mean reversion BUY | RSI 35.5 debole; prezzo -11.2% sotto MA50",
+      "relative_strength": {
+        "delta": 2.05,
+        "label": "\ud83d\ude80 sovraperforma +2.05%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 1.85,
+      "action": "\u2197 ACCUMULATE"
     },
     {
       "ticker": "META",
       "side": "HOLDING",
-      "price": 733.49,
+      "price": 732.305,
       "currency": "USD",
-      "var_pct": 1.52,
-      "atr_pct": 3.4883953122804243,
+      "var_pct": 1.36,
+      "atr_pct": 3.4947028283589594,
       "thresholds": {
-        "opportunity": -8.72,
+        "opportunity": -8.74,
         "caution": -3.49,
         "rally": 3.49,
-        "momentum": 8.72,
+        "momentum": 8.74,
         "atr_pct": 3.49,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.85,
+      "volume_z": -1.7,
       "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 70.8,
-      "ma50_distance_pct": 12.93,
+      "rsi": 70.6,
+      "ma50_distance_pct": 12.73,
       "mean_reversion_score": -3,
-      "mean_reversion_label": "\ud83d\udd34 mean reversion SELL | RSI 70.8 ipercomprato",
+      "mean_reversion_label": "\ud83d\udd34 mean reversion SELL | RSI 70.6 ipercomprato",
       "relative_strength": {
-        "delta": 2.16,
-        "label": "\ud83d\ude80 sovraperforma +2.16%"
+        "delta": 1.75,
+        "label": "\u2197 meglio del mercato +1.75%"
       },
       "calendar": {
         "event": null,
@@ -84,71 +120,35 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -1.71,
+      "composite_score": -1.48,
       "action": "\u2198 MONITOR"
-    },
-    {
-      "ticker": "ADBE",
-      "side": "HOLDING",
-      "price": 204.885,
-      "currency": "USD",
-      "var_pct": 1.12,
-      "atr_pct": 4.085916327601074,
-      "thresholds": {
-        "opportunity": -10.21,
-        "caution": -4.09,
-        "rally": 4.09,
-        "momentum": 10.21,
-        "atr_pct": 4.09,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -1.16,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 34.3,
-      "ma50_distance_pct": -11.7,
-      "mean_reversion_score": 3,
-      "mean_reversion_label": "\ud83d\udfe2 mean reversion BUY | RSI 34.3 debole; prezzo -11.7% sotto MA50",
-      "relative_strength": {
-        "delta": 1.76,
-        "label": "\u2197 meglio del mercato +1.76%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": 1.68,
-      "action": "\u2197 ACCUMULATE"
     },
     {
       "ticker": "MU",
       "side": "HOLDING",
-      "price": 768.12,
+      "price": 774.73,
       "currency": "USD",
-      "var_pct": -3.98,
-      "atr_pct": 7.794142522470077,
+      "var_pct": -3.16,
+      "atr_pct": 7.735818293971623,
       "thresholds": {
-        "opportunity": -19.49,
-        "caution": -7.79,
-        "rally": 7.79,
-        "momentum": 19.49,
-        "atr_pct": 7.79,
+        "opportunity": -19.34,
+        "caution": -7.74,
+        "rally": 7.74,
+        "momentum": 19.34,
+        "atr_pct": 7.74,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.15,
+      "volume_z": -1.59,
       "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 54.7,
-      "ma50_distance_pct": -1.89,
+      "rsi": 55.3,
+      "ma50_distance_pct": -1.16,
       "mean_reversion_score": 0,
       "mean_reversion_label": "neutrale",
       "relative_strength": {
-        "delta": -3.34,
-        "label": "\u26a0 sottoperforma -3.34%"
+        "delta": -2.77,
+        "label": "\u26a0 sottoperforma -2.77%"
       },
       "calendar": {
         "event": null,
@@ -156,79 +156,7 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -1.65,
-      "action": "\u2198 MONITOR"
-    },
-    {
-      "ticker": "AMT",
-      "side": "HOLDING",
-      "price": 199.602,
-      "currency": "USD",
-      "var_pct": 0.27,
-      "atr_pct": 1.9070108411994233,
-      "thresholds": {
-        "opportunity": -4.77,
-        "caution": -1.91,
-        "rally": 1.91,
-        "momentum": 4.77,
-        "atr_pct": 1.91,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -1.15,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 79.5,
-      "ma50_distance_pct": 6.6,
-      "mean_reversion_score": -2,
-      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 79.5 ipercomprato",
-      "relative_strength": {
-        "delta": 0.91,
-        "label": "\u2197 meglio del mercato +0.91%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -1.07,
-      "action": "\u2198 MONITOR"
-    },
-    {
-      "ticker": "SE",
-      "side": "HOLDING",
-      "price": 75.995,
-      "currency": "USD",
-      "var_pct": 0.34,
-      "atr_pct": 4.2481182589167705,
-      "thresholds": {
-        "opportunity": -10.62,
-        "caution": -4.25,
-        "rally": 4.25,
-        "momentum": 10.62,
-        "atr_pct": 4.25,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -2.74,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 65.0,
-      "ma50_distance_pct": 1.41,
-      "mean_reversion_score": -1,
-      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 65.0 forte",
-      "relative_strength": {
-        "delta": 0.98,
-        "label": "\u2197 meglio del mercato +0.98%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -1.03,
+      "composite_score": -1.31,
       "action": "\u2198 MONITOR"
     },
     {
@@ -268,31 +196,31 @@
       "action": "\u2198 MONITOR"
     },
     {
-      "ticker": "BSX",
+      "ticker": "AMT",
       "side": "HOLDING",
-      "price": 45.645,
+      "price": 200.6,
       "currency": "USD",
-      "var_pct": 0.23,
-      "atr_pct": 3.1266142679621507,
+      "var_pct": 0.77,
+      "atr_pct": 1.897616113145923,
       "thresholds": {
-        "opportunity": -7.82,
-        "caution": -3.13,
-        "rally": 3.13,
-        "momentum": 7.82,
-        "atr_pct": 3.13,
+        "opportunity": -4.74,
+        "caution": -1.9,
+        "rally": 1.9,
+        "momentum": 4.74,
+        "atr_pct": 1.9,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.44,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 60.4,
-      "ma50_distance_pct": 3.07,
-      "mean_reversion_score": -1,
-      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 60.4 forte",
+      "volume_z": -0.66,
+      "volume_label": "\u2713 normale",
+      "rsi": 80.2,
+      "ma50_distance_pct": 7.12,
+      "mean_reversion_score": -2,
+      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 80.2 ipercomprato",
       "relative_strength": {
-        "delta": 0.87,
-        "label": "\u2197 meglio del mercato +0.87%"
+        "delta": 1.16,
+        "label": "\u2197 meglio del mercato +1.16%"
       },
       "calendar": {
         "event": null,
@@ -300,7 +228,7 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -0.97,
+      "composite_score": -0.85,
       "action": "\u2198 MONITOR"
     },
     {
@@ -340,31 +268,31 @@
       "action": "\u2197 ACCUMULATE"
     },
     {
-      "ticker": "LLY",
+      "ticker": "SE",
       "side": "HOLDING",
-      "price": 1326.54,
+      "price": 76.14,
       "currency": "USD",
-      "var_pct": 0.92,
-      "atr_pct": 2.3901186026523615,
+      "var_pct": 0.53,
+      "atr_pct": 4.252402194620658,
       "thresholds": {
-        "opportunity": -5.98,
-        "caution": -2.39,
-        "rally": 2.39,
-        "momentum": 5.98,
-        "atr_pct": 2.39,
+        "opportunity": -10.63,
+        "caution": -4.25,
+        "rally": 4.25,
+        "momentum": 10.63,
+        "atr_pct": 4.25,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.43,
+      "volume_z": -1.84,
       "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 28.2,
-      "ma50_distance_pct": -2.21,
-      "mean_reversion_score": 2,
-      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 28.2 ipervenduto",
+      "rsi": 65.3,
+      "ma50_distance_pct": 1.58,
+      "mean_reversion_score": -1,
+      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 65.3 forte",
       "relative_strength": {
-        "delta": 1.56,
-        "label": "\u2197 meglio del mercato +1.56%"
+        "delta": 0.92,
+        "label": "\u2197 meglio del mercato +0.92%"
       },
       "calendar": {
         "event": null,
@@ -372,7 +300,43 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": 0.74,
+      "composite_score": -0.78,
+      "action": "\u2198 MONITOR"
+    },
+    {
+      "ticker": "LLY",
+      "side": "HOLDING",
+      "price": 1322.92,
+      "currency": "USD",
+      "var_pct": 0.64,
+      "atr_pct": 2.3962315834665846,
+      "thresholds": {
+        "opportunity": -5.99,
+        "caution": -2.4,
+        "rally": 2.4,
+        "momentum": 5.99,
+        "atr_pct": 2.4,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -1.92,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 26.9,
+      "ma50_distance_pct": -2.45,
+      "mean_reversion_score": 2,
+      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 26.9 ipervenduto",
+      "relative_strength": {
+        "delta": 1.03,
+        "label": "\u2197 meglio del mercato +1.03%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 0.73,
       "action": "\u2197 ACCUMULATE"
     },
     {
@@ -448,6 +412,42 @@
       "action": "\u2198 MONITOR"
     },
     {
+      "ticker": "BSX",
+      "side": "HOLDING",
+      "price": 45.885,
+      "currency": "USD",
+      "var_pct": 0.76,
+      "atr_pct": 3.1219360285001763,
+      "thresholds": {
+        "opportunity": -7.8,
+        "caution": -3.12,
+        "rally": 3.12,
+        "momentum": 7.8,
+        "atr_pct": 3.12,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -1.58,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 61.7,
+      "ma50_distance_pct": 3.61,
+      "mean_reversion_score": -1,
+      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 61.7 forte",
+      "relative_strength": {
+        "delta": 1.15,
+        "label": "\u2197 meglio del mercato +1.15%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": -0.63,
+      "action": "\u2198 MONITOR"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "side": "HOLDING",
       "price": 273.45,
@@ -481,6 +481,42 @@
       },
       "persistence_days": 1,
       "composite_score": 0.59,
+      "action": "\u2197 ACCUMULATE"
+    },
+    {
+      "ticker": "WMT",
+      "side": "HOLDING",
+      "price": 122.945,
+      "currency": "USD",
+      "var_pct": 1.06,
+      "atr_pct": 1.9281204973577881,
+      "thresholds": {
+        "opportunity": -4.82,
+        "caution": -1.93,
+        "rally": 1.93,
+        "momentum": 4.82,
+        "atr_pct": 1.93,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -1.19,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 36.5,
+      "ma50_distance_pct": -0.94,
+      "mean_reversion_score": 1,
+      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 36.5 debole",
+      "relative_strength": {
+        "delta": 1.45,
+        "label": "\u2197 meglio del mercato +1.45%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 0.58,
       "action": "\u2197 ACCUMULATE"
     },
     {
@@ -556,78 +592,6 @@
       "action": "\u26aa HOLD"
     },
     {
-      "ticker": "ZTS",
-      "side": "HOLDING",
-      "price": 82.74,
-      "currency": "USD",
-      "var_pct": 1.3,
-      "atr_pct": 3.1450667593734036,
-      "thresholds": {
-        "opportunity": -7.86,
-        "caution": -3.15,
-        "rally": 3.15,
-        "momentum": 7.86,
-        "atr_pct": 3.15,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -1.57,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 61.9,
-      "ma50_distance_pct": 2.27,
-      "mean_reversion_score": -1,
-      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 61.9 forte",
-      "relative_strength": {
-        "delta": 1.94,
-        "label": "\u2197 meglio del mercato +1.94%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -0.39,
-      "action": "\u26aa HOLD"
-    },
-    {
-      "ticker": "WMT",
-      "side": "HOLDING",
-      "price": 122.23,
-      "currency": "USD",
-      "var_pct": 0.47,
-      "atr_pct": 1.9396973336229424,
-      "thresholds": {
-        "opportunity": -4.85,
-        "caution": -1.94,
-        "rally": 1.94,
-        "momentum": 4.85,
-        "atr_pct": 1.94,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -1.53,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 32.9,
-      "ma50_distance_pct": -1.52,
-      "mean_reversion_score": 1,
-      "mean_reversion_label": "\ud83d\udcc9 oversold mild | RSI 32.9 debole",
-      "relative_strength": {
-        "delta": 1.11,
-        "label": "\u2197 meglio del mercato +1.11%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": 0.37,
-      "action": "\u26aa HOLD"
-    },
-    {
       "ticker": "BBVA.MC",
       "side": "WATCHLIST",
       "price": 21.49,
@@ -669,13 +633,13 @@
       "price": 15.42,
       "currency": "EUR",
       "var_pct": -0.9,
-      "atr_pct": 3.7845112548146904,
+      "atr_pct": 3.786827409352479,
       "thresholds": {
-        "opportunity": -9.46,
-        "caution": -3.78,
-        "rally": 3.78,
-        "momentum": 9.46,
-        "atr_pct": 3.78,
+        "opportunity": -9.47,
+        "caution": -3.79,
+        "rally": 3.79,
+        "momentum": 9.47,
+        "atr_pct": 3.79,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
@@ -733,6 +697,42 @@
       },
       "persistence_days": 1,
       "composite_score": -0.3,
+      "action": "\u26aa HOLD"
+    },
+    {
+      "ticker": "ZTS",
+      "side": "HOLDING",
+      "price": 82.67,
+      "currency": "USD",
+      "var_pct": 1.21,
+      "atr_pct": 3.148490836934671,
+      "thresholds": {
+        "opportunity": -7.87,
+        "caution": -3.15,
+        "rally": 3.15,
+        "momentum": 7.87,
+        "atr_pct": 3.15,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -0.9,
+      "volume_label": "\u2713 normale",
+      "rsi": 61.7,
+      "ma50_distance_pct": 2.16,
+      "mean_reversion_score": -1,
+      "mean_reversion_label": "\ud83d\udcc8 overbought mild | RSI 61.7 forte",
+      "relative_strength": {
+        "delta": 1.6,
+        "label": "\u2197 meglio del mercato +1.6%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": -0.29,
       "action": "\u26aa HOLD"
     },
     {
@@ -844,42 +844,6 @@
       "action": "\u26aa HOLD"
     },
     {
-      "ticker": "AMZN",
-      "side": "HOLDING",
-      "price": 271.56,
-      "currency": "USD",
-      "var_pct": 0.72,
-      "atr_pct": 2.4606499588813975,
-      "thresholds": {
-        "opportunity": -6.15,
-        "caution": -2.46,
-        "rally": 2.46,
-        "momentum": 6.15,
-        "atr_pct": 2.46,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -1.95,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 59.1,
-      "ma50_distance_pct": 5.67,
-      "mean_reversion_score": 0,
-      "mean_reversion_label": "neutrale",
-      "relative_strength": {
-        "delta": 1.36,
-        "label": "\u2197 meglio del mercato +1.36%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -0.18,
-      "action": "\u26aa HOLD"
-    },
-    {
       "ticker": "ENEL.MI",
       "side": "HOLDING",
       "price": 9.995,
@@ -932,7 +896,7 @@
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -1.5,
+      "volume_z": -1.51,
       "volume_label": "\ud83d\udd07 basso (rumore)",
       "rsi": 34.5,
       "ma50_distance_pct": 4.99,
@@ -949,42 +913,6 @@
       },
       "persistence_days": 1,
       "composite_score": -0.15,
-      "action": "\u26aa HOLD"
-    },
-    {
-      "ticker": "BKNG",
-      "side": "HOLDING",
-      "price": 152.715,
-      "currency": "USD",
-      "var_pct": 0.97,
-      "atr_pct": 3.482911591786899,
-      "thresholds": {
-        "opportunity": -8.71,
-        "caution": -3.48,
-        "rally": 3.48,
-        "momentum": 8.71,
-        "atr_pct": 3.48,
-        "method": "adaptive"
-      },
-      "tag": "NEUTRAL",
-      "base_score": 0,
-      "volume_z": -2.08,
-      "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 51.6,
-      "ma50_distance_pct": -1.14,
-      "mean_reversion_score": 0,
-      "mean_reversion_label": "neutrale",
-      "relative_strength": {
-        "delta": 1.61,
-        "label": "\u2197 meglio del mercato +1.61%"
-      },
-      "calendar": {
-        "event": null,
-        "in_days": null,
-        "date": null
-      },
-      "persistence_days": 1,
-      "composite_score": -0.14,
       "action": "\u26aa HOLD"
     },
     {
@@ -1026,29 +954,29 @@
     {
       "ticker": "NVDA",
       "side": "HOLDING",
-      "price": 134.97,
+      "price": 134.93,
       "currency": "USD",
-      "var_pct": -4.57,
-      "atr_pct": 5.697458325110301,
+      "var_pct": -4.6,
+      "atr_pct": 5.699569640252206,
       "thresholds": {
-        "opportunity": -14.24,
+        "opportunity": -14.25,
         "caution": -5.7,
         "rally": 5.7,
-        "momentum": 14.24,
+        "momentum": 14.25,
         "atr_pct": 5.7,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -1.45,
+      "volume_z": -1.12,
       "volume_label": "\ud83d\udd07 basso (rumore)",
       "rsi": 38.2,
-      "ma50_distance_pct": -20.86,
+      "ma50_distance_pct": -20.88,
       "mean_reversion_score": 3,
       "mean_reversion_label": "\ud83d\udfe2 mean reversion BUY | RSI 38.2 debole; prezzo -20.9% sotto MA50",
       "relative_strength": {
-        "delta": -3.93,
-        "label": "\u26a0 sottoperforma -3.93%"
+        "delta": -4.21,
+        "label": "\u26a0 sottoperforma -4.21%"
       },
       "calendar": {
         "event": null,
@@ -1056,7 +984,7 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -0.11,
+      "composite_score": -0.1,
       "action": "\u26aa HOLD"
     },
     {
@@ -1137,7 +1065,7 @@
       "price": 57.3,
       "currency": "EUR",
       "var_pct": 1.42,
-      "atr_pct": 1.922214660141426,
+      "atr_pct": 1.9247078610925572,
       "thresholds": {
         "opportunity": -4.81,
         "caution": -1.92,
@@ -1168,31 +1096,31 @@
       "action": "\u26aa HOLD"
     },
     {
-      "ticker": "MELI",
+      "ticker": "BKNG",
       "side": "HOLDING",
-      "price": 1517.08,
+      "price": 152.87,
       "currency": "USD",
-      "var_pct": 1.9,
-      "atr_pct": 3.216422866703819,
+      "var_pct": 1.07,
+      "atr_pct": 3.482178088956821,
       "thresholds": {
-        "opportunity": -8.04,
-        "caution": -3.22,
-        "rally": 3.22,
-        "momentum": 8.04,
-        "atr_pct": 3.22,
+        "opportunity": -8.71,
+        "caution": -3.48,
+        "rally": 3.48,
+        "momentum": 8.71,
+        "atr_pct": 3.48,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.82,
+      "volume_z": -1.7,
       "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 49.0,
-      "ma50_distance_pct": -3.34,
+      "rsi": 51.7,
+      "ma50_distance_pct": -1.05,
       "mean_reversion_score": 0,
       "mean_reversion_label": "neutrale",
       "relative_strength": {
-        "delta": 2.54,
-        "label": "\ud83d\ude80 sovraperforma +2.54%"
+        "delta": 1.46,
+        "label": "\u2197 meglio del mercato +1.46%"
       },
       "calendar": {
         "event": null,
@@ -1200,34 +1128,34 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -0.08,
+      "composite_score": -0.07,
       "action": "\u26aa HOLD"
     },
     {
       "ticker": "MSFT",
       "side": "HOLDING",
-      "price": 458.045,
+      "price": 458.7,
       "currency": "USD",
-      "var_pct": -0.16,
-      "atr_pct": 3.2402828572620375,
+      "var_pct": -0.01,
+      "atr_pct": 3.235155879612416,
       "thresholds": {
-        "opportunity": -8.1,
+        "opportunity": -8.09,
         "caution": -3.24,
         "rally": 3.24,
-        "momentum": 8.1,
+        "momentum": 8.09,
         "atr_pct": 3.24,
         "method": "adaptive"
       },
       "tag": "NEUTRAL",
       "base_score": 0,
-      "volume_z": -2.22,
+      "volume_z": -1.86,
       "volume_label": "\ud83d\udd07 basso (rumore)",
-      "rsi": 43.6,
-      "ma50_distance_pct": -8.15,
+      "rsi": 43.8,
+      "ma50_distance_pct": -8.01,
       "mean_reversion_score": 1,
       "mean_reversion_label": "\ud83d\udcc9 oversold mild",
       "relative_strength": {
-        "delta": 0.48,
+        "delta": 0.38,
         "label": "in linea"
       },
       "calendar": {
@@ -1236,7 +1164,79 @@
         "date": null
       },
       "persistence_days": 1,
-      "composite_score": -0.02,
+      "composite_score": 0.06,
+      "action": "\u26aa HOLD"
+    },
+    {
+      "ticker": "AMZN",
+      "side": "HOLDING",
+      "price": 272.7,
+      "currency": "USD",
+      "var_pct": 1.14,
+      "atr_pct": 2.467957475089005,
+      "thresholds": {
+        "opportunity": -6.17,
+        "caution": -2.47,
+        "rally": 2.47,
+        "momentum": 6.17,
+        "atr_pct": 2.47,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -1.4,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 60.0,
+      "ma50_distance_pct": 6.11,
+      "mean_reversion_score": 0,
+      "mean_reversion_label": "neutrale",
+      "relative_strength": {
+        "delta": 1.53,
+        "label": "\u2197 meglio del mercato +1.53%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 0.04,
+      "action": "\u26aa HOLD"
+    },
+    {
+      "ticker": "MELI",
+      "side": "HOLDING",
+      "price": 1511.11,
+      "currency": "USD",
+      "var_pct": 1.5,
+      "atr_pct": 3.2295252931685274,
+      "thresholds": {
+        "opportunity": -8.07,
+        "caution": -3.23,
+        "rally": 3.23,
+        "momentum": 8.07,
+        "atr_pct": 3.23,
+        "method": "adaptive"
+      },
+      "tag": "NEUTRAL",
+      "base_score": 0,
+      "volume_z": -1.77,
+      "volume_label": "\ud83d\udd07 basso (rumore)",
+      "rsi": 48.1,
+      "ma50_distance_pct": -3.72,
+      "mean_reversion_score": 0,
+      "mean_reversion_label": "neutrale",
+      "relative_strength": {
+        "delta": 1.89,
+        "label": "\u2197 meglio del mercato +1.89%"
+      },
+      "calendar": {
+        "event": null,
+        "in_days": null,
+        "date": null
+      },
+      "persistence_days": 1,
+      "composite_score": 0.04,
       "action": "\u26aa HOLD"
     },
     {
